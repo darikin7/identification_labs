@@ -1,0 +1,26 @@
+{
+  "users": {
+    "alice": {
+      "trusted_devices": [
+        {
+          "ip": "192.168.1.10",
+          "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0",
+          "lang": "uk-UA",
+          "tz": "Europe/Kyiv",
+          "screen": "1920x1080",
+          "hash": "485a6a25e07e6fc5c60efb8d3d54de4db617ef58dede4270064b47aa02c4f265",
+          "added_at": "2026-12-11T14:11:04"
+        },
+        {
+          "ip": "203.0.113.77",
+          "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0",
+          "lang": "en-US",
+          "tz": "Europe/Kyiv",
+          "screen": "1920x1080",
+          "hash": "379cdf94fd3e8f3f97fd1b8b1f3a9118785380b9613a99393977c8b9c75a7f28",
+          "added_at": "2026-12-11T14:11:04"
+        }
+      ]
+    }
+  }
+}

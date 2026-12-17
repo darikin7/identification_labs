@@ -1,0 +1,102 @@
+[
+  {
+    "user": "darikin",
+    "label": "genuine",
+    "distance": 0.873345947038329
+  },
+  {
+    "user": "darikin",
+    "label": "genuine",
+    "distance": 1.2177833111838048
+  },
+  {
+    "user": "darikin",
+    "label": "genuine",
+    "distance": 1.0258043358764743
+  },
+  {
+    "user": "darikin",
+    "label": "genuine",
+    "distance": 0.8033905550756568
+  },
+  {
+    "user": "darikin",
+    "label": "genuine",
+    "distance": 1.0283448818050551
+  },
+  {
+    "user": "darikin",
+    "label": "genuine",
+    "distance": 0.8954415639033249
+  },
+  {
+    "user": "darikin",
+    "label": "genuine",
+    "distance": 0.7265468811720507
+  },
+  {
+    "user": "darikin",
+    "label": "genuine",
+    "distance": 0.9617570834895482
+  },
+  {
+    "user": "darikin",
+    "label": "genuine",
+    "distance": 0.7303720924758138
+  },
+  {
+    "user": "darikin",
+    "label": "genuine",
+    "distance": 0.6307347168695703
+  },
+  {
+    "user": "darikin",
+    "label": "impostor",
+    "distance": 4.535075771931406
+  },
+  {
+    "user": "darikin",
+    "label": "impostor",
+    "distance": 3.7059378596946537
+  },
+  {
+    "user": "darikin",
+    "label": "impostor",
+    "distance": 6.067970935634406
+  },
+  {
+    "user": "darikin",
+    "label": "impostor",
+    "distance": 2.171645728518014
+  },
+  {
+    "user": "darikin",
+    "label": "impostor",
+    "distance": 3.0654611141928787
+  },
+  {
+    "user": "darikin",
+    "label": "impostor",
+    "distance": 2.4563200776894996
+  },
+  {
+    "user": "darikin",
+    "label": "impostor",
+    "distance": 3.7887293339429937
+  },
+  {
+    "user": "darikin",
+    "label": "impostor",
+    "distance": 2.9992231662595645
+  },
+  {
+    "user": "darikin",
+    "label": "impostor",
+    "distance": 4.109655398721916
+  },
+  {
+    "user": "darikin",
+    "label": "impostor",
+    "distance": 3.2596634930462622
+  }
+]
