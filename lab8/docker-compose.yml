@@ -1,0 +1,14 @@
+# ЛР №8 — FreeRADIUS у Docker. Запуск: docker compose up -d
+# Контейнер стартує у debug-режимі (-X), логи: docker logs -f freeradius
+services:
+  freeradius:
+    image: freeradius/freeradius-server:latest
+    container_name: freeradius
+    command: ["-X"]                      # entrypoint образу додає "freeradius" перед "-X"
+    ports:
+      - "1812:1812/udp"                  # Authentication
+      - "1813:1813/udp"                  # Accounting
+    volumes:
+      - ./config/clients.conf:/etc/freeradius/clients.conf:ro
+      - ./config/users:/etc/freeradius/mods-config/files/authorize:ro
+    restart: "no"

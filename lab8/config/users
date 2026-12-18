@@ -1,0 +1,17 @@
+# ЛР №8 — користувачі. Підміняє файл mods-config/files/authorize (це "users" з методички).
+# Формат: перший рядок — check-атрибути (що перевіряємо),
+#         наступні (з відступом) — reply-атрибути (що повертаємо NAS після успіху).
+
+# 1) Користувач із завдання. Authentication: пароль збігається -> Access-Accept
+student  Cleartext-Password := "password123"
+         Reply-Message := "Hello, %{User-Name}"
+
+# 2) Authorization: окрім автентифікації, сервер повертає VLAN 20 для порту/Wi-Fi
+teacher  Cleartext-Password := "Teach3r!2026"
+         Tunnel-Type := VLAN,
+         Tunnel-Medium-Type := IEEE-802,
+         Tunnel-Private-Group-Id := "20"
+
+# 3) Заблокований обліковий запис: пароль правильний, але доступ заборонено
+blocked  Cleartext-Password := "blocked123", Auth-Type := Reject
+         Reply-Message := "Account disabled"
